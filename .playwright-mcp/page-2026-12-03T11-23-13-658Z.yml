@@ -1,0 +1,42 @@
+- generic [ref=e299]:
+  - generic [ref=e300]:
+    - banner [ref=e301]:
+      - generic [ref=e302]:
+        - generic:
+          - generic:
+            - generic [ref=e303]:
+              - button "Open Menu" [ref=e304] [cursor=pointer]
+              - img "Open Menu" [ref=e305]
+            - generic [ref=e328]:
+              - navigation [ref=e330]:
+                - button "All Items" [active] [ref=e331] [cursor=pointer]
+                - button "Dynamic Catalog" [ref=e332] [cursor=pointer]
+                - link "About" [ref=e334] [cursor=pointer]:
+                  - /url: https://saucelabs.com/
+                - button "Logout" [ref=e335] [cursor=pointer]
+                - button "Reset App State" [ref=e336] [cursor=pointer]
+              - generic [ref=e337]:
+                - button "Close Menu" [ref=e338] [cursor=pointer]
+                - img "Close Menu" [ref=e339]
+        - generic [ref=e306]: Swag Labs
+        - button "Cart, empty" [ref=e309]
+      - generic [ref=e310]: "Checkout: Complete!"
+    - main [ref=e312]:
+      - img "Pony Express" [ref=e313]
+      - heading "Thank you for your order!" [level=2] [ref=e314]
+      - generic [ref=e315]: Your order has been dispatched, and will arrive just as fast as the pony can get there!
+      - generic [ref=e316]:
+        - button "Back Home" [ref=e317] [cursor=pointer]
+        - button "Generate PDF order" [ref=e318] [cursor=pointer]
+  - contentinfo [ref=e319]:
+    - list [ref=e320]:
+      - listitem [ref=e321]:
+        - link "X" [ref=e322] [cursor=pointer]:
+          - /url: https://x.com/saucelabs
+      - listitem [ref=e323]:
+        - link "Facebook" [ref=e324] [cursor=pointer]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=e325]:
+        - link "LinkedIn" [ref=e326] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=e327]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy
